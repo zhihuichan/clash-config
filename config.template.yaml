@@ -28,6 +28,12 @@ proxy-groups:
   - { name: 'USCARD', type: select, proxies: ['BWG', 'OVH'] }
 
 rules:
+    - DOMAIN-SUFFIX,muse.ai,PROXY
+    - DOMAIN-SUFFIX,auth.meta.com,PROXY
+    - DOMAIN-SUFFIX,meta.ai,PROXY
+    - DOMAIN-SUFFIX,metaaiusercontent.com,PROXY
+    - DOMAIN-SUFFIX,ecto1usercontent.com,PROXY
+    - DOMAIN-SUFFIX,meta-agents-apps.workers.dev,PROXY
     - 'DOMAIN-SUFFIX,6bit.cc,PROXY'
     - 'DOMAIN-SUFFIX,topcashback.com,PROXY'
     - 'DOMAIN-SUFFIX,topcashback.com,PROXY'
